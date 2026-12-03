@@ -42,7 +42,7 @@ menu:
         * Before or after HC5b: For the Transformer architecture in general, [Chapter 7](https://web.stanford.edu/~jurafsky/slp3/7.pdf). For masked language models, [Chapter 9](https://web.stanford.edu/~jurafsky/slp3/9.pdf) (sections 9.1 to 9.3). For instruction tuning and reinforcement learning from human feedback, [Chapter 8](https://web.stanford.edu/~jurafsky/slp3/8.pdf) (sections 8.1 to 8.3).
 * Week 6: Large Language Models
     * HC6a: [LLMs in Practice: training, adaptation and applications of LLMs](./slides/HC6a-LLMs-in-Practice.pdf)
-    * HC6b: LLM post-training, safety and alignment
+    * HC6b: [LLM post-training, safety and alignment](./slides/HC6b-Post-Training.pdf)
 * Week 7: Looking Inside and Looking Ahead
     * HC7a: Interpretability
     * HC7b: Conclusion and guest lecture by [Paul Verhagen](https://www.pauljverhagen.com)
