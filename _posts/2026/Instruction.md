@@ -43,7 +43,7 @@ You will write the blog post in the same groups as you did the earlier assignmen
 
 Here's an example of how you can link to assets:
 
-![The NLP cube]({{ '/assets/blog/2026/group0/nlp-cube.jpg' | relative_url }})
+![The NLP cube]({{ '/assets/blog/2026/group37/nlp-cube.jpg' | relative_url }})
 
 
 To view the blogpost, you can host the website locally and view the result. From the site's root repository run:
